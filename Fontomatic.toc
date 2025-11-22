@@ -1,0 +1,9 @@
+## Interface: 120000
+## Title: Font-o-matic
+## Notes: Font customization for chat, system, nameplates, and combat text
+## Author: rpmessner
+## Version: 0.1.0
+## SavedVariables: FontomaticDB
+
+Core.lua
+Fonts.lua
